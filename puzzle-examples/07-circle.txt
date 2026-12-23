@@ -1,0 +1,6 @@
+A is at 90,90
+B is between E and C
+C is +10,+10 from D
+D is -10,-10 from C
+E is +10,+10 from F
+F is at 200,200
